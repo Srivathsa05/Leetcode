@@ -108,6 +108,7 @@
 | [0012-integer-to-roman](https://github.com/Srivathsa05/Leetcode/tree/master/0012-integer-to-roman) |
 | [0223-rectangle-area](https://github.com/Srivathsa05/Leetcode/tree/master/0223-rectangle-area) |
 | [0258-add-digits](https://github.com/Srivathsa05/Leetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/Srivathsa05/Leetcode/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/Srivathsa05/Leetcode/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Srivathsa05/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Srivathsa05/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -470,4 +471,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Srivathsa05/Leetcode/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Srivathsa05/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
