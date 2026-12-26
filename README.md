@@ -52,6 +52,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Srivathsa05/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Srivathsa05/Leetcode/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3834-merge-adjacent-equal-elements](https://github.com/Srivathsa05/Leetcode/tree/master/3834-merge-adjacent-equal-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Srivathsa05/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Srivathsa05/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Srivathsa05/Leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Srivathsa05/Leetcode/tree/master/3903-smallest-stable-index-i) |
@@ -102,6 +103,7 @@
 | [3731-find-missing-elements](https://github.com/Srivathsa05/Leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Srivathsa05/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Srivathsa05/Leetcode/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Srivathsa05/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -189,6 +191,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Srivathsa05/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Srivathsa05/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Srivathsa05/Leetcode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Srivathsa05/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -208,6 +211,7 @@
 | [3360-stone-removal-game](https://github.com/Srivathsa05/Leetcode/tree/master/3360-stone-removal-game) |
 | [3612-process-string-with-special-operations-i](https://github.com/Srivathsa05/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 | [3834-merge-adjacent-equal-elements](https://github.com/Srivathsa05/Leetcode/tree/master/3834-merge-adjacent-equal-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Srivathsa05/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
