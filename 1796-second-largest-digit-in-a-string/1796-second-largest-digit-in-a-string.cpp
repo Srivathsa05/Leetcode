@@ -1,20 +1,28 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        vector<int> arr;
+        unordered_map<int,int> mp;
 
         for(char c : s) {
             if(c >= '0' && c <= '9') {
-                arr.push_back(c - '0');
+                mp[c-'0']++;
             }
         }
 
-        sort(arr.begin(), arr.end());
-        arr.erase(unique(arr.begin(), arr.end()), arr.end());
+        int first = -1, second = -1;
 
-        if(arr.size() <= 1)
-            return -1;
+        for(auto it : mp) {
+            int digit = it.first;
 
-        return arr[arr.size() - 2];
+            if(digit > first) {
+                second = first;
+                first = digit;
+            }
+            else if(digit > second) {
+                second = digit;
+            }
+        }
+
+        return second;
     }
 };
